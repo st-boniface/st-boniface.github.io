@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "profile": "repository-foundation-v1",
+  "tiers": {
+    "fast": [
+      "typecheck",
+      "test:unit",
+      "build"
+    ],
+    "full": [
+      "typecheck",
+      "test:unit",
+      "build"
+    ]
+  },
+  "requiredCapabilities": [
+    "typecheck",
+    "test:unit",
+    "build"
+  ],
+  "capabilityCommands": {
+    ".": {
+      "typecheck": [
+        "bun",
+        "run",
+        "typecheck"
+      ],
+      "test:unit": [
+        "bun",
+        "run",
+        "test"
+      ],
+      "build": [
+        "bun",
+        "run",
+        "build"
+      ]
+    }
+  },
+  "merge": {
+    "authority": "hosted",
+    "requiredChecks": [
+      "validate"
+    ]
+  }
+}

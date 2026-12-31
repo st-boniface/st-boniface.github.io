@@ -1,0 +1,21 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  packages: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    name: Deploy Pages
+    uses: moritzbrantner/reusable-workflows/.github/workflows/deploy-pages.yml@2e5f88197cc3066427e75994677a8fc0074f9c55 # main
+    with:
+      node_version: lts/*
+      build_command: bun run build

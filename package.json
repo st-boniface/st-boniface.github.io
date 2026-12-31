@@ -1,0 +1,17 @@
+{
+  "name": "st-boniface.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "verify": "bun run typecheck && bun run build && bun run test"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya-sans": "^6.0.2",
+    "@fontsource/grenze": "^6.0.2",
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2"
+  }
+}
