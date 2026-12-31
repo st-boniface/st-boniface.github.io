@@ -13,3 +13,7 @@ bun run verify  # type check, build and tests
 ```
 
 The headings are set in [Grenze](https://github.com/Omnibus-Type/Grenze) and the text in [Alegreya Sans](https://github.com/huertatipografica/Alegreya-Sans), both under the SIL Open Font License.
+
+## License
+
+The code is under the [MIT license](LICENSE). The text of the page, the drawing of the axe (`src/axe.svg`), the logo (`public/icon.svg`) and the preview picture (`public/social.png`) are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use and change them as you like, and credit St. Boniface with a link to https://st-boniface.github.io/. The fonts keep their own license, named above.

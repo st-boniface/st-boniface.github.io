@@ -1,6 +1,7 @@
 {
   "name": "st-boniface.github.io",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "bun build.ts",
